@@ -1,0 +1,13 @@
+[project]
+name = "aichecker"
+version = "0.1.0"
+description = "A small CLI that flags risky AI API behavior from JSONL logs."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "aichecker contributors" }]
+
+[project.scripts]
+aichecker = "aichecker.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
